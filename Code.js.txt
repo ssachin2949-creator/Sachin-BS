@@ -1,0 +1,9 @@
+// Import other scripts
+import { handleNavigation } from './navigation.js';
+import { handleContactForm } from './contact.js';
+
+// Handle navigation
+handleNavigation();
+
+// Handle contact form
+handleContactForm();

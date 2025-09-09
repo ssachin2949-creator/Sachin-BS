@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sachin B.S Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="                    
+            <li><a href="#about">About</a></li>
+            <li><a href="                        
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="                          
+        </ul>
+    </nav>
+    <section id="home">
+        <img src="profile-picture.jpg" alt="Sachin B.S">
+        <h1>Hi, I am Sachin B.S, a B.Sc. Information Technology student passionate about learning coding.</h1>
+    </section>
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Completed schooling, now pursuing B.Sc. Information Technology.</p>
+        <p>Currently a student, eager to learn and improve coding skills.</p>
+    </section>
+    <section id="skills">
+        <h2>Technical Skills</h2>
+        <ul>
+            <li>Java</li>
+            <li>C</li>
+            <li>C++</li>
+        </ul>
+    </section>
+    <section id="portfolio">
+        <h2>Portfolio/Projects</h2>
+        <p>No notable projects available yet.</p>
+    </section>
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: sachin@gmail.com</p>
+        <p>Phone: 1234567891</p>
+    </section>
+</body>
+</html>
